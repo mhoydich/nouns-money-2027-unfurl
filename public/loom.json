@@ -1,0 +1,45 @@
+{
+  "spec": "pointcast.loom/v1",
+  "surface": "nouns-money-2027",
+  "loomEndpoint": "https://pointcast.xyz/api/loom",
+  "rooms": [
+    "#nouns-money",
+    "#mint-queue",
+    "#loom",
+    "@mike"
+  ],
+  "holdersApi": "/api/holders",
+  "notes": {
+    "purpleRain": {
+      "serial": "NM27-PR-1984",
+      "loomArtId": "m_1n6s6p010b",
+      "webp": "/notes/purple-rain.webp",
+      "nounSvg": "/nouns/purple-rain-noun.svg"
+    },
+    "googol": {
+      "serial": "NM27-GG-1998",
+      "loomArtId": "m_2o3o075h18",
+      "webp": "/notes/googol.webp",
+      "nounSvg": "/nouns/googol-noun.svg"
+    }
+  },
+  "routes": {
+    "goodTidings": "/good-tidings/",
+    "p2p": "/p2p/",
+    "standaloneHtml": "/standalone.html"
+  },
+  "ecosystem": {
+    "officeNoun": "https://officenoun.xyz/",
+    "officeNounModules": [
+      "https://officenoun.xyz/kit/",
+      "https://officenoun.xyz/today/",
+      "https://officenoun.xyz/org/",
+      "https://officenoun.xyz/bench/",
+      "https://officenoun.xyz/badge/",
+      "https://officenoun.xyz/dao/",
+      "https://officenoun.xyz/loom/"
+    ],
+    "pointcastFlagship": "https://pointcast.xyz/nouns-money/home-2027/",
+    "publishingHub": "https://pointcast-publish-hub.mhoydich.workers.dev/"
+  }
+}
